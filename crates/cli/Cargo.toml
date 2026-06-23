@@ -1,0 +1,13 @@
+[package]
+name = "cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "rustreasoner"
+path = "src/main.rs"
+
+[dependencies]
+sat = { path = "../sat" }
+parser = { path = "../parser" }

@@ -108,8 +108,8 @@ milestone), then `logic` → `smt` → `theories` (SMT milestone).
 ### Phase 0 — Foundations & scaffolding
 
 - [x] Install Rust via `rustup`; pin stable in `rust-toolchain.toml`.
-- [ ] Create the cargo workspace; scaffold `sat`, `parser`, `cli`.
-- [ ] Core SAT types in `sat`
+- [x] Create the cargo workspace; scaffold `sat`, `parser`, `cli`.
+- [x] Core SAT types in `sat`
 - [ ] DIMACS CNF parser in `parser`.
 - [ ] `cli` skeleton: parse a `.cnf`
 
@@ -273,9 +273,9 @@ benchmarked against a baseline with one command.
 ## 8. Current status  ⟵ *read this first; keep it updated*
 
 - **Current phase:** Phase 0 — Foundations & scaffolding
-- **Current sub-task:** scaffold cargo workspace with `sat`, `parser`, `cli` crates
+- **Current sub-task:** DIMACS CNF parser in `parser`
 - **Last completed milestone:** none yet
-- **Next action:** Create the cargo workspace manifest and scaffold the `sat`, `parser`, and `cli` crates (Phase 0, task 2).
+- **Next action:** Implement a DIMACS CNF parser in the `parser` crate (Phase 0, task 4).
 - **Open questions / parking lot:**
   - Confirm difference-logic-before-EUF ordering (ADR-008) still matches priorities.
   - Pick the exact-rational library when Phase 6 begins (ADR-005).
